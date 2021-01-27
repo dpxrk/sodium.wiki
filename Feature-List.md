@@ -11,8 +11,11 @@
    * Logged in users can collect _salt_ (similar to receiving a like)
 ## 4. Stories
    * Content created by logged in users to collect _salt_
+   * Content can be deleted by logged in users
+   * Content can be updated by logged in users
 ## 5. Commenting on stories
    * Logged in users can share their opinions on how _salty_ they are or how _salty_ the article is
+   * Commenting on stories allow logged in users to throw _salt_
 ## 6. Follows and Feed
    *  _Salty_ users are capable to following other _salty_ users
    *  _Salty_ users will receive on their dashboard feed from _salty_ users they follow
