@@ -12,11 +12,11 @@
 ## 4. Stories / Publications
    * Content created by logged in users 
    * Content can collect _salt_
-   * Content can be deleted by logged in users
-   * Content can be updated by logged in users   
+   * Content can not be deleted or updated by user, but a "Are you sure" prompt will be available
 ## 5. Comments
-   * Logged in users can comment on stories   * 
+   * Logged in users can comment on stories    
    * Logged in users can _salt_ any comment
+   * Comments can not be deleted or updated by user, but a 'Are you sure' prompt will be available
 ## 6. Follows and Feeds
    *  _Salty_ users are capable of following other _salty_ users
    *  _Salty_ users will receive on their dashboard feed content from _salty_ users they follow
