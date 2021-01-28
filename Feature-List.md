@@ -15,9 +15,7 @@
    * Content can be deleted by logged in users
    * Content can be updated by logged in users   
 ## 5. Comments
-   * Logged in users can comment on stories
-   * Logged in users can delete their own comments
-   * Logged in users can edit their own comments
+   * Logged in users can comment on stories   * 
    * Logged in users can _salt_ any comment
 ## 6. Follows and Feeds
    *  _Salty_ users are capable of following other _salty_ users
