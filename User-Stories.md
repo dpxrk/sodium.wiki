@@ -133,12 +133,12 @@ As a logged-in user, I want to be able to throw salt at articles, so that othe
 -   What will happen if the user salts the article by accident?
 [](https://github.com/dpxrk/sodium/wiki/User-Stories#acceptance-criteria-5)Acceptance Criteria
 1.   Given that I'm a user who is signed in
-    - I can see the saltiness of any article at the top of the page
+     - I can see the saltiness of any article at the top of the page
 2.   When I want to salt an article
-    - I will need to go to the comment section of the article and
-    - find the salt icon in order to salt the article.
+     - I will need to go to the comment section of the article and
+     - find the salt icon in order to salt the article.
 3.   When I salt an article by accident
-    - I can re-click the salt icon to take my salt back
+     - I can re-click the salt icon to take my salt back
 
 [](https://github.com/dpxrk/sodium/wiki/User-Stories#user-profile-page)User Profile Page
 --------------------------------------------------------------------------------------------------------------------------------
