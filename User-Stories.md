@@ -100,27 +100,40 @@ As a logged-in user, I want to see trending salty publications that users have
 
 As a logged-in user, I want to be able to publish an article via a form at the top of the homepage, so that I can share with others my salty thoughts.
 
-...Questions and Acceptance Criteria
+
+-   Where will a logged-in user be able to compose and post an article?
+-   What restrictions are there on posting an article?
+-   What routes should we use for the article creation process?
+
+
+
+1.  Given that I'm a logged-in user that would like to post an article
+    -   When I click on my avatar in the upper right-hand navbar, a drop down menu will contain the option 'Write a story'
+    -   Then after selecting this option, I will arrive at a new page with the ability to create a 'Title' and 'Tell your story...'
+
+2.  Given that I am a logged-in user that is writing a story
+    -   Then I will not be able to publish an empty (unwritten) story
+
+3.  Given that I am a logged-in user that selects the 'Write a story' option from the navbar dropdown menu
+    -   When selected, I will be able to post a story via the '/new-story' route
+    -   Then I will be redirected to the `/p/:id/edit` route, after selcting the 'Publish' button, to preview my story 
+    -   When I have finalized my story and am ready to finalize my publication,  I will select the 'Publish Now' button 
+    -   Then I will be redirected to '@userName/articleTile-articleId' to view the story
+
 
 [](https://github.com/dpxrk/sodium/wiki/User-Stories#Salt-an-article) Salt an Article
 ----------------------------------------------------------------------------------------------------------------------
 
 As a logged-in user, I want to be able to throw salt at articles, so that other users know that I feel salty too.
 
-### [](https://github.com/dpxrk/sodium/wiki/User-Stories#Salt-an-article-#questions-5) Questions
--    How will the we see the amount of salt on an article?
--    How will the user be able to salt the article?     
--    What will happen if the user salts the article by accident?    
+...Questions and Acceptance Criteria
 
-### [](https://github.com/dpxrk/sodium/wiki/User-Stories#Salt-an-article-#Acceptance-Criteria-5) Acceptance Criteria
-1. Given that I'm a user who is signed in
-    -   I can see the saltiness of any article at the top of the page
-2. When I want to salt an article 
-    -   I will need to go to the comment section of the article and
-    -   find the salt icon in order to salt the article.
-3. When I salt an article by accident
-    -	I can re-click the salt icon to take my salt back
+[](https://github.com/dpxrk/sodium/wiki/User-Stories#see-collected-salt-for-an-article)See collected salt for an article
+------------------------------------------------------------------------------------------------------------------------------------------------------------
 
+As a logged-in user, I want to be able to see how much salt was collected by a single article, so that I can see how many other users salted it.
+
+...Questions and Acceptance Criteria
 
 [](https://github.com/dpxrk/sodium/wiki/User-Stories#user-profile-page)User Profile Page
 --------------------------------------------------------------------------------------------------------------------------------
