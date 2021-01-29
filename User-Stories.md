@@ -120,14 +120,7 @@ As a logged-in user, I want to be able to throw salt at articles, so that othe
     -   find the salt icon in order to salt the article.
 3. When I salt an article by accident
     -	I can re-click the salt icon to take my salt back
- 
 
-[](https://github.com/dpxrk/sodium/wiki/User-Stories#see-collected-salt-for-an-article)See collected salt for an article
-------------------------------------------------------------------------------------------------------------------------------------------------------------
-
-As a logged-in user, I want to be able to see how much salt was collected by a single article, so that I can see how many other users salted it.
-
-...Questions and Acceptance Criteria
 
 [](https://github.com/dpxrk/sodium/wiki/User-Stories#user-profile-page)User Profile Page
 --------------------------------------------------------------------------------------------------------------------------------
