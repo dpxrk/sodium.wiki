@@ -151,8 +151,48 @@ As a logged-in user, I want to be able to throw salt at articles, so that othe
 [](https://github.com/dpxrk/sodium/wiki/User-Stories#user-profile-page)User Profile Page
 --------------------------------------------------------------------------------------------------------------------------------
 
-As a logged-in user, I want to be able to see all the articles that I created, so that I can browse through all my salty thoughts that I shared with the other users on Sodium.
+Questions:
+1. How can a user see all their created articles?
+2. How will the tab for a user seeing created articles be made?
+3. What route will the button that takes a user to their articles follow?
+4. How can a user see other Salt Miners’ articles?
+5. What route will a button press on the “Miners’ Articles” button follow?
+6. How can I see just a specific Salt Miners’ Articles?
+7. Where would this search bar be created?
+8. How would the search bar find different search terms?
+	
+Answers:
 
-As a logged-in user, I want to be able to see all the articles for a single user other than myself, so that I can browse through all the thoughts for the user that I'm interested in knowing more about at the moment.
+=> Have a button on the “Feed and Follow” page as tab named <<insert Possible
+=> Names here>> in the top right corner.
 
-...Questions and Acceptance Criteria
+Possible Names
+-My Pantry
+-My Salt Mine
+-My Dinner Table
+-My Salty Tales
+-My Flavor Gallery
+-My Salt Gallery
+
+=> It will be formatted on the index.pug file.
+=> It will follow the username/users/articles/ route.
+=> There will be a button/tab on the “Feed and Follow” page named <<insert Possible Names here>> in the top left corner.
+
+Possible Names
+-The Pantry
+-The Salt Mine
+-The Dinner Table
+-Salty Tales
+-The Flavor Gallery
+-The Salt Gallery
+
+=> It will be created on the index.pug file and follow the users/articles/ route.
+=> Have a search bar at the top of the page right in the center that can be 
+   used to search for a specific UserName, LastName, FirstName, ArticleName or ArticleType. 
+=> I believe it would exist in a cross between the app.js for the request and 
+   response, and on the HTML and CSS pages for proper formatting (I’m not sure this would use a pug file).
+=> It would parse through the different tables in the databases to bring back 
+   the requested information.
+		
+
+
