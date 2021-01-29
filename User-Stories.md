@@ -91,9 +91,17 @@ As a logged-in user, I want to logout via a button on the navigation bar, so t
 [](https://github.com/dpxrk/sodium/wiki/User-Stories#see-all-the-salt)See all the Salt
 ----------------------------------------------------------------------------------------------------------------------------------
 
-As a logged-in user, I want to see trending salty publications that users have created on Sodium as a list on the homepage, so that I can see what is making people feel salty.
+As a logged-in user, I want to see trending salty stories that users have created on Sodium, so that I can see what is making people feel salty.
+-   Where will trending stories be located on Sodium?
+-   What constitutes a trending story?
+-   What happens if a user selects a story?
+1.  Given that I'm a logged-in user that would like see trending stories
+    -   When I navigate to the 'home' page (or '/' path), all trending stories will be displayed
+2.  Given that I am a logged-in user viewing trending stories
+    -   Then I will see the top X stories with the most 'salts'
+3.  Given that I am a logged-in user that selects a trending story
+    -   When selected, I will be redirected to the route ('/articleTitle-articleId')
 
-...Questions and Acceptance Criteria
 
 [](https://github.com/dpxrk/sodium/wiki/User-Stories#publish-an-article) Publish an Article
 --------------------------------------------------------------------------------------------------------------------------
