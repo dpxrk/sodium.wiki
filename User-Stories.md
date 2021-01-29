@@ -107,7 +107,20 @@ As a logged-in user, I want to be able to publish an article via a form at the
 
 As a logged-in user, I want to be able to throw salt at articles, so that other users know that I feel salty too.
 
-...Questions and Acceptance Criteria
+[](https://github.com/dpxrk/sodium/wiki/User-Stories#Salt-an-article-#questions-5) Questions
+- How will the we see the amount of salt on an article?
+- How will the user be able to salt the article?     
+- What will happen if the user salts the article by accident?    
+
+[](https://github.com/dpxrk/sodium/wiki/User-Stories#Salt-an-article-#Acceptance-Criteria-5) Acceptance Criteria
+1. Given that I'm a user who is signed in
+    -   I can see the saltiness of any article at the top of the page
+2. When I want to salt an article 
+    -   I will need to go to the comment section of the article and
+    -   find the salt icon in order to salt the article.
+3. When I salt an article by accident
+    -	I can re-click the salt icon to take my salt back
+ 
 
 [](https://github.com/dpxrk/sodium/wiki/User-Stories#see-collected-salt-for-an-article)See collected salt for an article
 ------------------------------------------------------------------------------------------------------------------------------------------------------------
