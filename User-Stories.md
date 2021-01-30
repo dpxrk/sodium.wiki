@@ -200,10 +200,10 @@ Acceptance Criteria
 5. When I, as registered user presses the tab that takes me to all other articles
    - It will be created and formatted on the index.pug file and 
    - It will follow the users/articles/ route.
-6.  As a logged in and registered user wanting to find a specific article
+6. As a logged in and registered user wanting to find a specific article
    - I can use the search bar which will be located at the top of the page right in the center 
    - And this search bar can be used to search for a specific UserName, LastName, FirstName, ArticleName or ArticleType.
-7.  As a logged in and registered user when I use the search bar
+7. As a logged in and registered user when I use the search bar
    - I know it would exist in a cross between the app.js for the request and response function,
    - and on the HTML and CSS pages for proper formatting (I’m not sure this would use a pug file).
 8. When I type in a specific search term to find an article
