@@ -101,7 +101,6 @@ As a Demo User, I want to learn how to interact with a website interface that I 
     -   When I am accessing the site as a demo user I will also not be able to edit any profile features
 
 
-
 [](https://github.com/dpxrk/sodium/wiki/User-Stories#logout)Logout
 ----------------------------------------------------------------------------------------------------------
 
@@ -113,6 +112,8 @@ As a logged-in user, I want to logout via a button on the navigation bar, so t
 ----------------------------------------------------------------------------------------------------------------------------------
 
 As a logged-in user, I want to see trending salty stories that users have created on Sodium, so that I can see what is making people feel salty.
+
+
 -   Where will trending stories be located on Sodium?
 -   What constitutes a trending story?
 -   What happens if a user selects a story?
@@ -145,7 +146,7 @@ As a logged-in user, I want to be able to publish an article via a form at the
 
 3.  Given that I am a logged-in user that selects the 'Write a story' option from the navbar dropdown menu
     -   When selected, I will be able to post a story via the '/new-story' route
-    -   Then I will be redirected to the `/p/:id/edit` route, after selcting the 'Publish' button, to preview my story 
+    -   Then I will be redirected to the `/p/:id/edit` route, after selecting the 'Publish' button, to preview my story 
     -   When I have finalized my story and am ready to finalize my publication,  I will select the 'Publish Now' button 
     -   Then I will be redirected to '@userName/articleTile-articleId' to view the story
 
@@ -177,48 +178,37 @@ As a logged-in user, I want to be able to see all the articles that I created, s
 As a logged-in user, I want to be able to see all the articles for a single user other than myself, so that I can browse through all the thoughts for the user that I'm interested in knowing more about at the moment.
 
 Questions:
-•	How can a user see all their created articles?
-•	How will the tab for a user seeing created articles be made?
-•	What route will the button that takes a user to their articles follow?
-•	How can a user see other Salt Miners’ articles?
-•	What route will a button press on the “Miners’ Articles” button follow?
-•	How can I see just a specific Salt Miners’ Articles?
-•	Where would this search bar be created?
-•	How would the search bar find different search terms?
+-   How can a user see all their created articles?
+-   How will the tab for a user seeing created articles be made?
+-   What route will the button that takes a user to their articles follow?
+-   How can a user see other Salt Miners’ articles?
+-   What route will a button press on the “Miners’ Articles” button follow?
+-   How can I see just a specific Salt Miners’ Articles?
+-   Where would this search bar be created?
+-   How would the search bar find different search terms?
 
 Acceptance Criteria
 1. Given that I’m registered user and publisher on Sodium
-- When I’m on the main “Feed and Follow” page, I will look for a button in the form of a tab named >insert Possible Names here< in the top right corner that will take me to my articles.
-
-Possible Names -My Pantry-* -My Salt Mine-* -My Dinner Table-* -My Salty Tales-* -My Flavor Gallery-* -My Salt Gallery-
-
+   - When I’m on the main “Feed and Follow” page, I will look for a button in the form of a tab named >insert Possible Names here< in the top right corner that will take me to my articles.
 2. When I, as a registered user and publisher, click this tab button 
-- It will be formatted in the index.pug file.
-- Then it is formatted on the front end and sent back so I can see the articles.
-
+   - It will be formatted in the index.pug file.
+   - Then it is formatted on the front end and sent back so I can see the articles.
 3. When I, as a user and publisher, click the tab to show me my articles
-- It will follow the username/users/articles/ route.
-
+   - It will follow the username/users/articles/ route.
 4. As registered user on Sodium that prefers to only read other’s articles and rate them
-- When I’m on the main “Feed and Follow” page, there will be a button/tab named >insert Possible Names here< in the top left corner that will take me to all available articles.
-
-Possible Names -The Pantry-* -The Salt Mine-* -The Dinner Table-* -Salty Tales-* -The Flavor Gallery-* -The Salt Gallery-
-
+   - When I’m on the main “Feed and Follow” page, there will be a button/tab named >insert Possible Names here< in the top left corner that will take me to all available articles.
 5. When I, as registered user presses the tab that takes me to all other articles
-- It will be created and formatted on the index.pug file and 
-- It will follow the users/articles/ route.
-
+   - It will be created and formatted on the index.pug file and 
+   - It will follow the users/articles/ route.
 6.  As a logged in and registered user wanting to find a specific article
-- I can use the search bar which will be located at the top of the page right in the center 
-- And this search bar can be used to search for a specific UserName, LastName, FirstName, ArticleName or ArticleType.
-
+   - I can use the search bar which will be located at the top of the page right in the center 
+   - And this search bar can be used to search for a specific UserName, LastName, FirstName, ArticleName or ArticleType.
 7.  As a logged in and registered user when I use the search bar
-- I know it would exist in a cross between the app.js for the request and response function,
-- and on the HTML and CSS pages for proper formatting (I’m not sure this would use a pug file).
-
+   - I know it would exist in a cross between the app.js for the request and response function,
+   - and on the HTML and CSS pages for proper formatting (I’m not sure this would use a pug file).
 8. When I type in a specific search term to find an article
-- When I press “enter” I know the code will parse through the different tables in the databases 
-- And then it will bring back the requested information.
+   - When I press “enter” I know the code will parse through the different tables in the databases 
+   - And then it will bring back the requested information.
 
 		
 
