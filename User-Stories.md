@@ -163,7 +163,8 @@ Questions:
 	
 Answers:
 
-=> Have a button on the “Feed and Follow” page as tab named <<insert Possible Names here>> in the top right corner.
+=> Have a button on the “Feed and Follow” page as tab named >insert Possible Names here< in the top right corner.
+
 Possible Names
 -My Pantry-*
 -My Salt Mine-*
@@ -176,7 +177,8 @@ Possible Names
 
 => It will follow the username/users/articles/ route.
 
-=> There will be a button/tab on the “Feed and Follow” page named <<insert Possible Names here>> in the top left corner.
+=> There will be a button/tab on the “Feed and Follow” page named >insert Possible Names here< in the top left corner.
+
 Possible Names
 -The Pantry-*
 -The Salt Mine-*
