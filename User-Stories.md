@@ -164,33 +164,37 @@ Questions:
 Answers:
 
 => Have a button on the “Feed and Follow” page as tab named <<insert Possible
-=> Names here>> in the top right corner.
 
+=> Names here>> in the top right corner.
 Possible Names
--My Pantry
--My Salt Mine
--My Dinner Table
--My Salty Tales
--My Flavor Gallery
--My Salt Gallery
+-My Pantry-*
+-My Salt Mine-*
+-My Dinner Table-*
+-My Salty Tales-*
+-My Flavor Gallery-*
+-My Salt Gallery-
 
 => It will be formatted on the index.pug file.
-=> It will follow the username/users/articles/ route.
-=> There will be a button/tab on the “Feed and Follow” page named <<insert Possible Names here>> in the top left corner.
 
+=> It will follow the username/users/articles/ route.
+
+=> There will be a button/tab on the “Feed and Follow” page named <<insert Possible Names here>> in the top left corner.
 Possible Names
--The Pantry
--The Salt Mine
--The Dinner Table
--Salty Tales
--The Flavor Gallery
--The Salt Gallery
+-The Pantry-*
+-The Salt Mine-*
+-The Dinner Table-*
+-Salty Tales-*
+-The Flavor Gallery-*
+-The Salt Gallery-*
 
 => It will be created on the index.pug file and follow the users/articles/ route.
+
 => Have a search bar at the top of the page right in the center that can be 
-   used to search for a specific UserName, LastName, FirstName, ArticleName or ArticleType. 
+used to search for a specific UserName, LastName, FirstName, ArticleName or ArticleType. 
+
 => I believe it would exist in a cross between the app.js for the request and 
-   response, and on the HTML and CSS pages for proper formatting (I’m not sure this would use a pug file).
+response, and on the HTML and CSS pages for proper formatting (I’m not sure this would use a pug file).
+
 => It would parse through the different tables in the databases to bring back 
    the requested information.
 		
