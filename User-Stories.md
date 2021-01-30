@@ -77,9 +77,30 @@ As an unauthorized user, I want to be able to sign up for the website via a si
 [](https://github.com/dpxrk/sodium/wiki/User-Stories#demo-user)Demo User
 ----------------------------------------------------------------------------------------------------------------
 
-As a first-time user who just wants to demo Sodium, I want to be able to try out the site with a demo user login via a single button click on the login and signup form, so that I can access Sodium without having to go through the trouble of creating a new account.
+As a Demo User, I want to learn how to interact with a website interface that I have never seen before, so that I can read and write articles, and subscribe to authors I want to follow.
 
-...Questions and Acceptance Criteria
+-   How do I access the site as a demo user?
+-   Can a logged in user find/use the demo?
+-   Am I being tracked in any way?
+-   What restrictions are there on the demo user profile?
+
+
+1.  Given that I'm a logged out or unregistered user that would like to use the site via a demo profile
+    -   When I click on the 'Get Started' button in the upper right-hand navbar, a modal will popup with the ability to register as a new user 
+    or continue as a demo user
+    -   Then after selecting the 'Continue as Demo User' option, I will arrive at the home page with the trending articles displayed
+2.  Given that I am on the site as a registered and logged in user
+    -   Then I will not be able to access the demo user option
+3.  Given that I am on the site as a demo user
+    -   Then I will be tracked only in the sense that my session id is registered under the demo user profile in order to access demo user 
+    content/functionalities
+    -   When I close my browser, I will be signed out of my session and therefore required to either register, log in or continue as a demo 
+    user
+4.  Given that I am on the site as a demo user
+    -   Then I will not be able to comment, 'salt' or publish any articles
+    -   When I am accessing the site as a demo user I will also not be able to edit any profile features
+
+
 
 [](https://github.com/dpxrk/sodium/wiki/User-Stories#logout)Logout
 ----------------------------------------------------------------------------------------------------------
