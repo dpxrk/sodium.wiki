@@ -13,11 +13,12 @@ Schema for PostgresQL using Sequelize ORM
 | email        | string    | not null, unique      |
 | passwordHash | string    | not null              |
 | profileImage | string    |                       |
-| phoneNumber  | NUMERIC   |                       |
+| phoneNumber  | NUMERIC   | unique                |
 | createdAt    | DATE      | not null              |
 | updatedAt    | DATE      | not null              |
 
 -   unique index on `email`
+-   unique index on `phoneNumber`
 -   Sequelize `hasMany` `Salts` association
 -   Sequelize `hasMany` `Articles` association
 -   Sequelize `hasMany` `Comments` association
@@ -58,7 +59,7 @@ Schema for PostgresQL using Sequelize ORM
 |-------------|-----------|-------------------------------|
 | id          | SERIAL    | not null, primary key         |
 | articleId   | INT       | foreign key, not null, unique |
-| userId      | INT       | foreign key, not null,unique  |
+| userId      | INT       | foreign key, not null, unique |
 | createdAt   | DATE      | not null                      |
 | updatedAt   | DATE      | not null                      |
 
