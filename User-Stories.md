@@ -69,9 +69,9 @@ As an unauthorized user, I want to be able to sign up for the website via a si
 5.  When I try to fill out the form with a password without a special character (i.e !@#$) and press Enter or press the "Sign Up" button
     -   Then at the top of the form, I will see a red message `Password is missing at least 1 special character(i.e !@#$)`
 6.  When I try to fill out the form with a valid email, username, and password and press Enter or press the "Sign Up" button
-    -   Then I will be redirected to the homepage at the `/` route.
+    -   Then I will be redirected to the homepage at the ```/``` route.
 7.  Given that I am a user that just signed up
-    -   When I refresh the homepage at the `/` route
+    -   When I refresh the homepage at the ```/``` route
     -   Then I will still be logged in
 
 [](https://github.com/dpxrk/sodium/wiki/User-Stories#demo-user)Demo User
@@ -114,7 +114,7 @@ As a logged-in user, I want to logout via a button on the navigation bar, so t
     -   When I am on any page within the site, I will have access to the logout option via the dropdown menu that is activated upon clicking on my avatar
 
 2.  Given that I am a logged-in user that is selecting the logout option in the dropdown menu
-    -   When I select 'logout', I will be logged out of my account and redirected to the home page ```('/')```
+    -   When I select 'logout', I will be logged out of my account and redirected to the home page ```/```
 
 [](https://github.com/dpxrk/sodium/wiki/User-Stories#see-all-the-salt)See all the Salt
 ----------------------------------------------------------------------------------------------------------------------------------
@@ -126,11 +126,11 @@ As a logged-in user, I want to see trending salty stories that users have create
 -   What constitutes a trending story?
 -   What happens if a user selects a story?
 1.  Given that I'm a logged-in user that would like see trending stories
-    -   When I navigate to the 'home' page (or '/' path), all trending stories will be displayed
+    -   When I navigate to the 'home' page ```/```, all trending stories will be displayed
 2.  Given that I am a logged-in user viewing trending stories
     -   Then I will see the top X stories with the most 'salts'
 3.  Given that I am a logged-in user that selects a trending story
-    -   When selected, I will be redirected to the route ('/articleTitle-articleId')
+    -   When selected, I will be redirected to the route ```/articleTitle-articleId```
 
 
 [](https://github.com/dpxrk/sodium/wiki/User-Stories#publish-an-article) Publish an Article
@@ -156,7 +156,7 @@ As a logged-in user, I want to be able to publish an article via a form at the
     -   When selected, I will be able to post a story via the '/new-story' route
     -   Then I will be redirected to the `/p/:id/edit` route, after selecting the 'Publish' button, to preview my story 
     -   When I have finalized my story and am ready to finalize my publication,  I will select the 'Publish Now' button 
-    -   Then I will be redirected to '@userName/articleTile-articleId' to view the story
+    -   Then I will be redirected to ```@userName/articleTile-articleId``` to view the story
 
 
 [](https://github.com/dpxrk/sodium/wiki/User-Stories#Salt-an-article) Salt an Article
@@ -202,12 +202,12 @@ Acceptance Criteria
    - It will be formatted in the index.pug file.
    - Then it is formatted on the front end and sent back so I can see the articles.
 3. When I, as a user and publisher, click the tab to show me my articles
-   - It will follow the username/users/articles/ route.
+   - It will follow the ```username/users/articles``` route.
 4. As registered user on Sodium that prefers to only read other’s articles and rate them
    - When I’m on the main “Feed and Follow” page, there will be a button/tab named >insert Possible Names here< in the top left corner that will take me to all available articles.
 5. When I, as registered user presses the tab that takes me to all other articles
    - It will be created and formatted on the index.pug file and 
-   - It will follow the users/articles/ route.
+   - It will follow the ```users/articles``` route.
 6. As a logged in and registered user wanting to find a specific article
    - I can use the search bar which will be located at the top of the page right in the center 
    - And this search bar can be used to search for a specific UserName, LastName, FirstName, ArticleName or ArticleType.
