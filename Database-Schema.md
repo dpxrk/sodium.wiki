@@ -36,7 +36,9 @@ Schema for PostgresQL using Sequelize ORM
 | createdAt   | DATE      | not null, defaultValue|
 | updatedAt   | DATE      | not null, defaultValue|
 
+-   Sequelize `hasOne` `Users` association
 -   Sequelize `hasOne` `Articles` association
+
 
 [](https://github.com/dpxrk/sodium/wiki/Database-Schema#Articles) `Articles`
 ------------------------------------------------------------------------------------------------------------
