@@ -106,7 +106,15 @@ As a Demo User, I want to learn how to interact with a website interface that I 
 
 As a logged-in user, I want to logout via a button on the navigation bar, so that I can hide my account information to the rest of the users on this device.
 
-...Questions and Acceptance Criteria
+-   Where will a logged-in user be able to logout?
+-   What is required to logout?
+
+
+1.  Given that I'm a logged-in user that would like to logout
+    -   When I am on any page within the site, I will have access to the logout option via the dropdown menu that is activated upon clicking on my avatar
+
+2.  Given that I am a logged-in user that is selecting the logout option in the dropdown menu
+    -   When I select 'logout', I will be logged out of my account and redirected to the home page ```('/')```
 
 [](https://github.com/dpxrk/sodium/wiki/User-Stories#see-all-the-salt)See all the Salt
 ----------------------------------------------------------------------------------------------------------------------------------
