@@ -28,7 +28,7 @@
 | id          | SERIAL    | not null, primary key |
 | userId      | int       | foreign key, not null |
 | articleId   | int       | foreign key, not null |
-| title       | varchar   |                       |
+| title       | STRING    |                       |
 | createdAt   | DATE      | not null              |
 | updatedAt   | DATE      | not null              |
 
