@@ -16,8 +16,10 @@
 | createdAt    | DATE      | not null              |
 | updatedAt    | DATE      | not null              |
 
-
-
+-   unique index on `email`
+-   Sequelize `hasMany` `Salts` association
+-   Sequelize `hasMany` `Articles` association
+-   Sequelize `hasMany` `Comments` association
 
 
 
@@ -28,11 +30,11 @@
 | id          | SERIAL    | not null, primary key |
 | userId      | int       | foreign key, not null |
 | articleId   | int       | foreign key, not null |
-| title       | STRING    |                       |
+| content     | STRING    |                       |
 | createdAt   | DATE      | not null              |
 | updatedAt   | DATE      | not null              |
 
-
+-   Sequelize `hasOne` `Articles` association
 
 [](https://github.com/dpxrk/sodium/wiki/Database-Schema#Articles) `Articles`
 ------------------------------------------------------------------------------------------------------------
@@ -45,6 +47,10 @@
 | createdAt   | DATE      | not null              |
 | updatedAt   | DATE      | not null              |
 
+-   Sequelize `hasOne` `Comments` association
+-   Sequelize `belongsTo` `Salts` association
+
+
 [](https://github.com/dpxrk/sodium/wiki/Database-Schema#Salts) `Salts`
 ---------------------------------------------------------------------------------------------
 | Column Name | Data Type | Details               |
@@ -55,6 +61,10 @@
 | createdAt   | DATE      | not null              |
 | updatedAt   | DATE      | not null              |
 
+-   Sequelize `hasMany` `Articles` association
+-   Sequelize `belongsTo` `Users` association
+
+
 [](https://github.com/dpxrk/sodium/wiki/Database-Schema#Categories) `Categories`
 ------------------------------------------------------------------------------------------------
 | Column Name | Data Type | Details               |
@@ -64,6 +74,9 @@
 | createdAt   | DATE      | not null              |
 | updatedAt   | DATE      | not null              |
 
+-   Sequelize `hasOne` `Article_categories` association
+
+
 [](https://github.com/dpxrk/sodium/wiki/Database-Schema#Article_Categories) `Article Categories`
 -------------------------------------------------------------------------------------------------
 | Column Name | Data Type | Details               |
@@ -72,3 +85,5 @@
 | categoryId  | INT       | not null              |
 | createdAt   | DATE      | not null              |
 | updatedAt   | DATE      | not null              |
+
+-   Sequelize `belongsToMany` `Articles` association
