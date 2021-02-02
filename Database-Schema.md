@@ -45,3 +45,13 @@
 | createdAt   | DATE      | not null              |
 | updatedAt   | DATE      | not null              |
 
+[](https://github.com/dpxrk/sodium/wiki/Database-Schema#Salts) `Salts`
+---------------------------------------------------------------------------------------------
+| Column Name | Data Type | Details               |
+|-------------|-----------|-----------------------|
+| id          | SERIAL    | not null, primary key |
+| articleId   | INT       | foreign key, not null |
+| userId      | INT       | foreign key, not null |
+| createdAt   | DATE      | not null              |
+| updatedAt   | DATE      | not null              |
+
