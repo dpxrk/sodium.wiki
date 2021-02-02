@@ -63,3 +63,12 @@
 | type        | TEXT      | not null              |
 | createdAt   | DATE      | not null              |
 | updatedAt   | DATE      | not null              |
+
+[](https://github.com/dpxrk/sodium/wiki/Database-Schema#Article_Categories) `Article Categories`
+-------------------------------------------------------------------------------------------------
+| Column Name | Data Type | Details               |
+|-------------|-----------|-----------------------|
+| articleId   | SERIAL    | not null, primary key |
+| categoryId  | INT       | not null              |
+| createdAt   | DATE      | not null              |
+| updatedAt   | DATE      | not null              |
