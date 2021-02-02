@@ -53,13 +53,13 @@
 
 [](https://github.com/dpxrk/sodium/wiki/Database-Schema#Salts) `Salts`
 ---------------------------------------------------------------------------------------------
-| Column Name | Data Type | Details               |
-|-------------|-----------|-----------------------|
-| id          | SERIAL    | not null, primary key |
-| articleId   | INT       | foreign key, not null |
-| userId      | INT       | foreign key, not null |
-| createdAt   | DATE      | not null              |
-| updatedAt   | DATE      | not null              |
+| Column Name | Data Type | Details                       |
+|-------------|-----------|-------------------------------|
+| id          | SERIAL    | not null, primary key         |
+| articleId   | INT       | foreign key, not null, unique |
+| userId      | INT       | foreign key, not null,unique  |
+| createdAt   | DATE      | not null                      |
+| updatedAt   | DATE      | not null                      |
 
 -   Sequelize `hasMany` `Articles` association
 -   Sequelize `belongsTo` `Users` association
@@ -86,4 +86,4 @@
 | createdAt   | DATE      | not null              |
 | updatedAt   | DATE      | not null              |
 
--   Sequelize `belongsToMany` `Articles` association
+-   Sequelize `belongsToMany` `Articles` association 
