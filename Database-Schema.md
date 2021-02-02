@@ -50,7 +50,7 @@ Schema for PostgresQL using Sequelize ORM
 | updatedAt   | DATE      | not null, defaultValue|
 
 -   Sequelize `hasOne` `Comments` association
--   Sequelize `belongsTo` `Salts` association
+-   Sequelize `hasMany` `Salts` association
 
 
 [](https://github.com/dpxrk/sodium/wiki/Database-Schema#Salts) `Salts`
