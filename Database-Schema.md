@@ -11,11 +11,11 @@ Schema for PostgresQL using Sequelize ORM
 | firstName    | string    | not null              |
 | lastName     | string    | not null              |
 | email        | string    | not null, unique      |
-| passwordHash | string    | not null              |
+| passwordHash | string    | not null, binary      |
 | profileImage | string    |                       |
 | phoneNumber  | NUMERIC   | unique                |
-| createdAt    | DATE      | not null              |
-| updatedAt    | DATE      | not null              |
+| createdAt    | DATE      | not null, defaultValue|
+| updatedAt    | DATE      | not null, defaultValue|
 
 -   unique index on `email`
 -   unique index on `phoneNumber`
@@ -33,8 +33,8 @@ Schema for PostgresQL using Sequelize ORM
 | userId      | int       | foreign key, not null |
 | articleId   | int       | foreign key, not null |
 | content     | TEXT      | not null              |
-| createdAt   | DATE      | not null              |
-| updatedAt   | DATE      | not null              |
+| createdAt   | DATE      | not null, defaultValue|
+| updatedAt   | DATE      | not null, defaultValue|
 
 -   Sequelize `hasOne` `Articles` association
 
@@ -46,8 +46,8 @@ Schema for PostgresQL using Sequelize ORM
 | authorId    | INT       | foreign key, not null |
 | title       | STRING    | not null              |
 | content     | TEXT      | not null              |
-| createdAt   | DATE      | not null              |
-| updatedAt   | DATE      | not null              |
+| createdAt   | DATE      | not null, defaultValue|
+| updatedAt   | DATE      | not null, defaultValue|
 
 -   Sequelize `hasOne` `Comments` association
 -   Sequelize `belongsTo` `Salts` association
@@ -60,8 +60,8 @@ Schema for PostgresQL using Sequelize ORM
 | id          | SERIAL    | not null, primary key         |
 | articleId   | INT       | foreign key, not null, unique |
 | userId      | INT       | foreign key, not null, unique |
-| createdAt   | DATE      | not null                      |
-| updatedAt   | DATE      | not null                      |
+| createdAt   | DATE      | not null, defaultValue        |
+| updatedAt   | DATE      | not null, defaultValue        |
 
 -   Sequelize `belongsTo` `Articles` association
 -   Sequelize `belongsTo` `Users` association
@@ -73,8 +73,8 @@ Schema for PostgresQL using Sequelize ORM
 |-------------|-----------|-----------------------|
 | id          | SERIAL    | not null, primary key |
 | type        | TEXT      | not null              |
-| createdAt   | DATE      | not null              |
-| updatedAt   | DATE      | not null              |
+| createdAt   | DATE      | not null, defaultValue|
+| updatedAt   | DATE      | not null, defaultValue|
 
 -   Sequelize `hasOne` `Article_categories` association
 
@@ -85,7 +85,7 @@ Schema for PostgresQL using Sequelize ORM
 |-------------|-----------|-----------------------|
 | articleId   | SERIAL    | not null, primary key |
 | categoryId  | INT       | not null              |
-| createdAt   | DATE      | not null              |
-| updatedAt   | DATE      | not null              |
+| createdAt   | DATE      | not null, defaultValue|
+| updatedAt   | DATE      | not null, defaultValue|
 
 -   Sequelize `belongsToMany` `Articles` association 
