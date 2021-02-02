@@ -1,7 +1,7 @@
 # Will be edited for markdown 
 [Database Schema](https://dbdiagram.io/d/6014a5cc80d742080a386bc0)
 
-# Users
+## **Users**
 | Column Name  | Data Type | Details               |
 |--------------|-----------|-----------------------|
 | id           | serial    | not null, primary key |
@@ -13,3 +13,14 @@
 | phoneNumber  | NUMERIC   |                       |
 | createdAt    | DATE      | not null              |
 | updatedAt    | DATE      | not null              |
+
+
+## **Comments**
+| Column Name | Data Type | Details               |
+|-------------|-----------|-----------------------|
+| id          | SERIAL    | not null, primary key |
+| userId      | int       | foreign key, not null |
+| articleId   | int       | foreign key, not null |
+| title       | varchar   |                       |
+| createdAt   | DATE      | not null              |
+| updatedAt   | DATE      | not null              |
