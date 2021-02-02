@@ -1,5 +1,5 @@
 
-[Database Schema](https://dbdiagram.io/d/6014a5cc80d742080a386bc0)
+# [Database Schema](https://dbdiagram.io/d/6014a5cc80d742080a386bc0)
 
 [](https://github.com/dpxrk/sodium/wiki/Database-Schema#Users) `Users`
 -------------------------------------------------------------------------------------------------------------
