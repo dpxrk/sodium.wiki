@@ -73,7 +73,7 @@ Schema for PostgresQL using Sequelize ORM
 ------------------------------------------------------------------------------------------------
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
-| id          | SERIAL    | not null, primary key |
+| categoryId  | SERIAL    | not null, primary key |
 | type        | TEXT      | not null              |
 | createdAt   | DATE      | not null, defaultValue|
 | updatedAt   | DATE      | not null, defaultValue|
