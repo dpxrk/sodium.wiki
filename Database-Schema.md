@@ -31,7 +31,7 @@ Schema for PostgresQL using Sequelize ORM
 | id          | SERIAL    | not null, primary key |
 | userId      | int       | foreign key, not null |
 | articleId   | int       | foreign key, not null |
-| content     | STRING    |                       |
+| content     | TEXT      |                       |
 | createdAt   | DATE      | not null              |
 | updatedAt   | DATE      | not null              |
 
