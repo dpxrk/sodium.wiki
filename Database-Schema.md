@@ -34,4 +34,14 @@
 
 
 
+[](https://github.com/dpxrk/sodium/wiki/Database-Schema#Articles) `Articles`
+------------------------------------------------------------------------------------------------------------
+| Column Name | Data Type | Details               |
+|-------------|-----------|-----------------------|
+| id          | SERIAL    | not null, primary key |
+| authorId    | INT       | foreign key, not null |
+| title       | STRING    | not null              |
+| content     | TEXT      | not null              |
+| createdAt   | DATE      | not null              |
+| updatedAt   | DATE      | not null              |
 
