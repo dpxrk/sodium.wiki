@@ -55,3 +55,11 @@
 | createdAt   | DATE      | not null              |
 | updatedAt   | DATE      | not null              |
 
+[](https://github.com/dpxrk/sodium/wiki/Database-Schema#Categories) `Categories`
+------------------------------------------------------------------------------------------------
+| Column Name | Data Type | Details               |
+|-------------|-----------|-----------------------|
+| id          | SERIAL    | not null, primary key |
+| type        | TEXT      | not null              |
+| createdAt   | DATE      | not null              |
+| updatedAt   | DATE      | not null              |
