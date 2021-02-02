@@ -62,7 +62,7 @@ Schema for PostgresQL using Sequelize ORM
 | createdAt   | DATE      | not null                      |
 | updatedAt   | DATE      | not null                      |
 
--   Sequelize `hasMany` `Articles` association
+-   Sequelize `belongsTo` `Articles` association
 -   Sequelize `belongsTo` `Users` association
 
 
