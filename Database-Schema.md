@@ -88,9 +88,10 @@ Schema for PostgresQL using Sequelize ORM
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
 | id          | SERIAL    | not null, primary key |
-| articleId   | INT       | not null              |
+| articleId   | INT       | not null, foreign key |
 | categoryId  | INT       | not null              |
 | createdAt   | DATE      | not null, defaultValue|
 | updatedAt   | DATE      | not null, defaultValue|
 
 -   Sequelize `belongsToMany` `Articles` through `Article_category` association 
+
