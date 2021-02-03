@@ -44,7 +44,7 @@ Schema for PostgresQL using Sequelize ORM
 ------------------------------------------------------------------------------------------------------------
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
-| articleId   | SERIAL    | not null, primary key |
+| id          | SERIAL    | not null, primary key |
 | authorId    | INT       | foreign key, not null |
 | title       | STRING    | not null              |
 | content     | TEXT      | not null              |
@@ -74,7 +74,7 @@ Schema for PostgresQL using Sequelize ORM
 ------------------------------------------------------------------------------------------------
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
-| categoryId  | SERIAL    | not null, primary key |
+| id          | SERIAL    | not null, primary key |
 | type        | TEXT      | not null              |
 | createdAt   | DATE      | not null, defaultValue|
 | updatedAt   | DATE      | not null, defaultValue|
