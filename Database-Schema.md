@@ -36,8 +36,8 @@ Schema for PostgresQL using Sequelize ORM
 | createdAt   | DATE      | not null, defaultValue|
 | updatedAt   | DATE      | not null, defaultValue|
 
--   Sequelize `hasOne` `Users` association
--   Sequelize `hasOne` `Articles` association
+-   Sequelize `belongsTo` `Users` association
+-   Sequelize `belongsTo` `Articles` association
 
 
 [](https://github.com/dpxrk/sodium/wiki/Database-Schema#Articles) `Articles`
@@ -53,6 +53,7 @@ Schema for PostgresQL using Sequelize ORM
 
 -   Sequelize `hasOne` `Comments` association
 -   Sequelize `hasMany` `Salts` association
+-   Sequelize belongsToMany `Categories` through `Article_Categories` association 
 
 
 [](https://github.com/dpxrk/sodium/wiki/Database-Schema#Salts) `Salts`
@@ -78,7 +79,8 @@ Schema for PostgresQL using Sequelize ORM
 | createdAt   | DATE      | not null, defaultValue|
 | updatedAt   | DATE      | not null, defaultValue|
 
--   Sequelize `hasOne` `Article_categories` association
+-   Sequelize `hasMany` `Article_categories` association
+-   Sequelize `belongsToMany` `Articles` through `Article_Categories` association 
 
 
 [](https://github.com/dpxrk/sodium/wiki/Database-Schema#Article_Categories) `Article Categories`
