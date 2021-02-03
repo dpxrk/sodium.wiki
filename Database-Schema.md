@@ -53,7 +53,7 @@ Schema for PostgresQL using Sequelize ORM
 
 -   Sequelize `hasMany` `Comments` association
 -   Sequelize `hasMany` `Salts` association
--   Sequelize belongsToMany `Categories` through `Article_Categories` association 
+-   Sequelize belongsToMany `Categories` through `Article_category` association 
 
 
 [](https://github.com/dpxrk/sodium/wiki/Database-Schema#Salts) `Salts`
@@ -87,9 +87,10 @@ Schema for PostgresQL using Sequelize ORM
 -------------------------------------------------------------------------------------------------
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
+| id          | SERIAL    | not null, primary key |
 | articleId   | SERIAL    | not null, primary key |
 | categoryId  | INT       | not null              |
 | createdAt   | DATE      | not null, defaultValue|
 | updatedAt   | DATE      | not null, defaultValue|
 
--   Sequelize `belongsToMany` `Articles` association 
+-   Sequelize `belongsToMany` `Articles` through `Article_category` association 
