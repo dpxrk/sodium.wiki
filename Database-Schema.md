@@ -51,7 +51,7 @@ Schema for PostgresQL using Sequelize ORM
 | createdAt   | DATE      | not null, defaultValue|
 | updatedAt   | DATE      | not null, defaultValue|
 
--   Sequelize `hasOne` `Comments` association
+-   Sequelize `hasMany` `Comments` association
 -   Sequelize `hasMany` `Salts` association
 -   Sequelize belongsToMany `Categories` through `Article_Categories` association 
 
