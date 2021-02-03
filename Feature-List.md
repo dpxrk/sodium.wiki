@@ -8,8 +8,8 @@
 ## 3. Salts
    * Logged in users can throw _salt_ (similar to giving a like) 
    * Logged in users can collect _salt_ (similar to receiving a like)
-   * _Salts_ collected by publications can be viewed by non-users and users alike
-## 4. Stories / Publications
+   * _Salts_ collected by articles can be viewed by non-users and users alike
+## 4. Articles / Stories
    * Content created by logged in users 
    * Content can collect _salt_
    * Content can not be deleted or updated by user, but a "Are you sure" prompt will be available
