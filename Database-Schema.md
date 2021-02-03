@@ -88,7 +88,7 @@ Schema for PostgresQL using Sequelize ORM
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
 | id          | SERIAL    | not null, primary key |
-| articleId   | SERIAL    | not null              |
+| articleId   | INT       | not null              |
 | categoryId  | INT       | not null              |
 | createdAt   | DATE      | not null, defaultValue|
 | updatedAt   | DATE      | not null, defaultValue|
