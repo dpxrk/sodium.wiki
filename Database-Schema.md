@@ -48,6 +48,7 @@ Schema for PostgresQL using Sequelize ORM
 | authorId    | INT       | foreign key, not null |
 | title       | STRING    | not null              |
 | content     | TEXT      | not null              |
+| image       | STRING    | not null              |
 | createdAt   | DATE      | not null, defaultValue|
 | updatedAt   | DATE      | not null, defaultValue|
 
